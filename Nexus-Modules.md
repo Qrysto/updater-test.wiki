@@ -4,4 +4,4 @@ Besides the core functionalities that the Nexus Wallet provides, Nexus allows us
 
 If you're a Nexus Wallet user and looking for a guide to install a Nexus module, read **[Install a Nexus module](./Install.md)**
 
-If you're a developer and looking for a guide to write your own module, read **[Nexus Module Developer Guide](./Develop.md)**
+If you're a developer and looking for a guide to write your own module, read **[Nexus Module Developer Guide](Develop)**
